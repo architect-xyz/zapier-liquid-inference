@@ -1,0 +1,29 @@
+{
+  "name": "architect-inference-zapier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Zapier integration of Architect Inference",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "zapier-platform-core": "19.3.0"
+  },
+  "devDependencies": {
+    "nock": "14.0.17",
+    "prettier": "3.9.6",
+    "zapier-platform-cli": "19.3.0"
+  },
+  "scripts": {
+    "test": "node --test 'test/*.test.js'",
+    "validate": "zapier-platform validate",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/architect-xyz/zapier-liquid-inference.git"
+  }
+}
