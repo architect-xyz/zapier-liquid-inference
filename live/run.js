@@ -1,17 +1,5 @@
 'use strict'
 
-// Runs one step of the integration against the router at `ARCHITECT_BASE_URL`
-// with the key in `ARCHITECT_API_KEY`, and prints the result as JSON. A test
-// of the source repository starts a real router and runs this script once for
-// each step.
-//
-// Usage: node live/run.js <step> [input JSON]
-// <step> is `authentication`, a trigger key or a create key.
-//
-// Zapier's file storage is a fake here, because the test has no Zapier
-// account. Every request to the router and to a provider's image link is
-// real.
-
 process.env.ZAPIER_DEPLOY_KEY = process.env.ZAPIER_DEPLOY_KEY || 'live-test'
 
 const nock = require('nock')

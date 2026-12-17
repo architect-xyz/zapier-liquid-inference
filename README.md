@@ -6,7 +6,7 @@ embeddings and transcripts with [Architect Inference](https://architect.co/infer
 with a price cap on each step.
 
 Architect Inference sends each request to one of many AI model providers. It
-has an OpenAI-compatible API at `https://router.inference.ai.exchange/v1`.
+has an HTTP API at `https://router.inference.ai.exchange/v1`.
 
 ## Actions
 
@@ -39,8 +39,8 @@ refuses a key that cannot spend.
   pay for that job. Use the price cap and the spend limit of the key.
 - A Zap that runs a step again sends a new request, and you pay for it again.
 - Transcribe Audio gives the exchange the link of the Zapier file. The exchange
-  reads the audio from that link. It reads WAV, FLAC, MP3, Ogg, WebM, M4A and
-  AAC, up to 25 MB and two hours.
+  reads .wav, .flac, .mp3, .ogg, .webm, .m4a and .aac files, up to 25 MB and two
+  hours.
 
 ## Develop
 

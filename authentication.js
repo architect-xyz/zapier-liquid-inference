@@ -2,9 +2,6 @@
 
 const { BASE_URL } = require('./lib/api')
 
-// `/v1/exchange/limits` refuses a key that is not valid, and names the
-// workspace and the scope of a valid key. The `arc` CLI reads it for the same
-// reason.
 const test = async (z) => {
   const response = await z.request({ url: `${BASE_URL}/exchange/limits` })
   const limits = response.data

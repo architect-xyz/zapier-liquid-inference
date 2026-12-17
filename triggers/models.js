@@ -2,9 +2,6 @@
 
 const { BASE_URL } = require('../lib/api')
 
-// The models that a dropdown offers, from `GET /v1/models?kind=<kind>`. The
-// list keeps each router model and preset that buys the kind, such as
-// `architect.auto`.
 const NOUNS = {
   text: 'Text Model',
   image: 'Image Model',
@@ -24,7 +21,6 @@ const modelTrigger = (kind) => {
     },
     operation: {
       perform: async (z, bundle) => {
-        // The router returns the whole list in one page.
         if (bundle.meta.page) {
           return []
         }

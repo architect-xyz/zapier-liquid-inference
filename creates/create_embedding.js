@@ -19,8 +19,6 @@ const perform = async (z, bundle) => {
   const body = response.data
   const embedding = (body.data && body.data[0] && body.data[0].embedding) || []
   return {
-    // Zapier shows an array as a list. A vector database step needs the
-    // vector as one JSON value.
     embedding_json: JSON.stringify(embedding),
     dimensions: embedding.length,
     model: body.model || model,

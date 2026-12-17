@@ -9,8 +9,6 @@ const {
   receiptSample,
 } = require('../lib/api')
 
-// The exchange does not keep images, and the link of a provider can expire,
-// so the step copies the image to Zapier's file storage.
 const stash = (z, image) => {
   const mediaType = image.media_type || 'image/png'
   if (image.b64_json) {

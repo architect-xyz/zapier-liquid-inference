@@ -14,8 +14,6 @@ module.exports = {
   version: require('./package.json').version,
   platformVersion: require('zapier-platform-core').version,
   authentication,
-  // An empty optional field arrives as an empty string, and each step leaves
-  // it out of the request.
   flags: { cleanInputData: false },
   beforeRequest: [addApiKey],
   afterResponse: [handleErrors],

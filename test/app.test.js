@@ -1,8 +1,6 @@
 'use strict'
 
-// `z.stashFile` calls Zapier's RPC service, which this test answers with nock.
 process.env.ZAPIER_DEPLOY_KEY = 'test-deploy-key'
-// The test fakes the default router, so a router from the shell must not apply.
 delete process.env.ARCHITECT_BASE_URL
 
 const assert = require('node:assert/strict')
@@ -23,8 +21,6 @@ const exchange = {
   charge: { cap_usd: 0.01, fee_usd: 0.0001, total_usd: 0.002 },
 }
 
-// Answers the RPC call of `z.stashFile` and the upload that follows it, and
-// returns the scope so a test can check that the file arrived.
 const stashService = () => {
   nock('https://rpc.zapier.com')
     .post('/cli')
